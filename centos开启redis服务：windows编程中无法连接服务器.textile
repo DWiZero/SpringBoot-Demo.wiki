@@ -1,0 +1,8 @@
+参考：http://blog.csdn.net/bk_guo/article/details/51996141
+1.确定服务器开启
+ping {ip}
+2.redis.conf中的配置
+修改bind 127.0.0.1为真实ip
+3.端口是否开启
+centos7开启端口
+/sbin/iptables -I INPUT -p tcp --dport 8000 -j ACCEPT #开启8000端口 
