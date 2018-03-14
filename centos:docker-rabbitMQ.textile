@@ -1,4 +1,4 @@
-1.root权限
+1. root权限
 su
 2.开启docker服务
 service docker start
